@@ -7,7 +7,8 @@
 
   ### 🚀 Open Source
 
-  - **[github/spec-kit](https://github.com/github/spec-kit)** (⭐ 90k) — Contributor & Extension Author
+  - **[github/spec-kit](https://github.com/github/spec-kit)** (⭐ 110k) — Contributor & Extension Author
+    - [#2475](https://github.com/github/spec-kit/pull/2475) `Merged` — Completed `specify self upgrade`: in-place upgrades for `uv tool`/`pipx`, dry-run previews, pinned release tags, and verification
     - [#2316](https://github.com/github/spec-kit/pull/2316) `Merged` — Added `specify self` CLI commands: `self check` for release/version update detection and `self upgrade` as a safe non-destructive stub
     - [#2296](https://github.com/github/spec-kit/pull/2296) `Merged` — Patched a directory traversal vulnerability in `CommandRegistrar` with lexical containment checks (+22 regression tests)
     - [#2252](https://github.com/github/spec-kit/pull/2252) `Merged` — Authored **[Blueprint](https://github.com/chordpli/spec-kit-blueprint)**: pre-implementation planner that turns spec artifacts into file-level blueprints
